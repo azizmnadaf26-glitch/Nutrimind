@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family - NutriMind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar glass-card">
+        <a href="index.html" class="logo">🌿 NutriMind</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="tracker.html">Tracker</a></li>
+            <li><a href="family.html" class="active">Family</a></li>
+        </ul>
+        <button class="mobile-menu-btn">☰</button>
+    </nav>
+
+    <div class="container" style="max-width: 800px;">
+        <div class="grid-2" style="grid-template-columns: 1fr 2fr; gap: 2rem;">
+            
+            <!-- Add Member Form -->
+            <div class="glass-card" style="padding: 2rem; height: fit-content;">
+                <h3 class="mb-2">Add Family Member</h3>
+                <form id="addFamilyForm">
+                    <div class="form-group">
+                        <label for="memberName">Name</label>
+                        <input type="text" id="memberName" class="form-control" required placeholder="e.g. Mom">
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Add Member ➕</button>
+                </form>
+            </div>
+
+            <!-- Family List -->
+            <div>
+                <h2 class="mb-3">Family Streaks 👨‍👩‍👧‍👦</h2>
+                <div id="familyListContainer" style="display: flex; flex-direction: column; gap: 1rem;">
+                    <!-- Members injected here -->
+                </div>
+                
+                <div id="emptyFamilyState" class="glass-card text-center text-muted" style="padding: 3rem 2rem; display: none;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem; opacity: 0.5;">🫂</div>
+                    <p>No family members added yet.<br>Add your family to track their progress together!</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <style>
+        .family-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            background: rgba(255, 255, 255, 0.8);
+        }
+        
+        .member-info h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .member-streak {
+            background: rgba(224, 122, 59, 0.1);
+            color: var(--secondary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-block;
+        }
+
+        .remove-btn {
+            background: none;
+            border: none;
+            color: #ef4444;
+            font-size: 1.2rem;
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 8px;
+            transition: background 0.3s;
+        }
+        
+        .remove-btn:hover {
+            background: rgba(239, 68, 68, 0.1);
+        }
+    </style>
+
+    <script src="script.js"></script>
+</body>
+</html>

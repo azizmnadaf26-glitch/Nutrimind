@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracker - NutriMind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar glass-card">
+        <a href="index.html" class="logo">🌿 NutriMind</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="tracker.html" class="active">Tracker</a></li>
+            <li><a href="family.html">Family</a></li>
+        </ul>
+        <button class="mobile-menu-btn">☰</button>
+    </nav>
+
+    <div class="container" style="max-width: 600px;">
+        <div class="glass-card text-center" style="padding: 3rem 2rem; margin-top: 2rem;">
+            <div style="font-size: 4rem; margin-bottom: 1rem;" id="streakEmoji">🔥</div>
+            <h2 class="mb-1" style="font-size: 2rem;">Current Streak</h2>
+            <h1 class="text-primary" style="font-size: 3.5rem; margin-bottom: 1rem;" id="streakCount">0 Days</h1>
+            
+            <p class="text-muted mb-4" id="streakMotivation" style="font-size: 1.1rem; max-width: 400px; margin: 0 auto 2rem auto;">
+                Start your journey today. Mark your diet as followed to begin your streak!
+            </p>
+
+            <div style="background: rgba(0,0,0,0.05); border-radius: 999px; height: 12px; width: 100%; max-width: 400px; margin: 0 auto 2rem auto; overflow: hidden; position: relative;">
+                <div id="streakBar" style="background: var(--secondary); height: 100%; width: 0%; transition: width 0.5s ease-out; border-radius: 999px;"></div>
+            </div>
+
+            <button id="markFollowedBtn" class="btn btn-primary" style="font-size: 1.2rem; padding: 1rem 3rem; width: 100%; max-width: 300px;">
+                ✅ Mark as Followed Today
+            </button>
+        </div>
+        
+        <div class="glass-card mt-3" style="padding: 1.5rem; margin-top: 1.5rem;">
+            <h3 class="mb-2 text-center">Daily Reminder</h3>
+            <div style="display: flex; gap: 1rem; justify-content: center; align-items: center;">
+                <input type="time" id="reminderTime" class="form-control" style="width: auto;">
+                <button id="saveReminderBtn" class="btn btn-secondary">Set Reminder</button>
+            </div>
+            <p id="reminderStatus" class="text-muted text-center mt-2" style="font-size: 0.9rem;"></p>
+        </div>
+
+        <div class="glass-card mt-3 text-center" style="padding: 1.5rem; margin-top: 1.5rem;">
+            <p class="text-muted" style="font-size: 0.9rem;">
+                <span id="lastTrackedText">Never tracked</span>
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
